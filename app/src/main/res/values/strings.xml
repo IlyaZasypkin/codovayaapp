@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CodovayAPP</string>
+    <string name="main_title">Кодовая / Мобильное приложение</string>
+    <string name="greetings">С возвращением!</string>
+    <string name="auth_advice">Войдите, чтобы продолжить обучение</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="enter">Войти</string>
+    <string name="registration">Регистрация</string>
+    <string name="show_course">Открыть курс</string>
+</resources>
