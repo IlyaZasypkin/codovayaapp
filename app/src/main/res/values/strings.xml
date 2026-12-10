@@ -9,4 +9,13 @@
     <string name="enter">Войти</string>
     <string name="registration">Регистрация</string>
     <string name="show_course">Открыть курс</string>
+    <string name="school_title">Кодовая</string>
+    <string name="order">Ваш заказ</string>
+    <string name="group">Онлайн группа</string>
+    <string name="coursename">Python с нуля</string>
+    <string name="date">Старт 8 декабря - вт и чт, 19:00-20:30 МСК\n</string>
+    <string name="teacher">Анна Миронова</string>
+    <string name="amount">16 занятий</string>
+    <string name="price">24 000 руб</string>
+    <string name="open">Открыть курс</string>
 </resources>
